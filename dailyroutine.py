@@ -1,0 +1,6 @@
+print("My daily routine:")
+print("5.30AM wake up for school")
+print("6.30AM departure from home")
+print("3.30PM school ends")
+print("9.00PM I do my homework for 2 hours")
+print(f"Total hours spent on homework: {7*2} hours")
